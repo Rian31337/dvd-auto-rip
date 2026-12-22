@@ -1,0 +1,8 @@
+[Unit]
+Description=Rip plyty DVD z /dev/%i
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/dvd-rip /dev/%i
+TimeoutStartSec=4h
+Nice=10

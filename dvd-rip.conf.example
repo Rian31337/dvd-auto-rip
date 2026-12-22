@@ -1,0 +1,9 @@
+# /etc/dvd-rip.conf (bash)
+OUT_MOVIES="/srv/media/movies"
+OUT_SERIES="/srv/media/series"
+QUALITY=20          # x264 RF, nizej = lepsza jakosc
+MIN_EP_SEC=900      # najkrotszy odcinek
+MAX_EP_SEC=7200     # najdluzszy odcinek
+
+# Opcjonalny webhook Home Assistant (dostaje JSON: title, message)
+HA_WEBHOOK_URL=""
